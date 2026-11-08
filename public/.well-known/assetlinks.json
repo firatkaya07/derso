@@ -1,0 +1,17 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dersomatik.app",
+      "sha256_cert_fingerprints": [
+        "5F:32:A9:22:EE:FB:F3:94:59:40:31:AD:B5:C4:DB:FC:3D:D9:5A:61:5C:75:2C:65:3A:61:E2:22:92:65:93:28",
+        "2A:0B:38:B5:CD:0A:F5:6D:52:30:02:DF:10:EA:BE:2D:2E:95:46:80:A9:16:0E:62:96:1F:73:0D:3F:85:7D:73",
+        "08:C7:77:86:C0:76:F3:75:0C:28:73:BB:E6:8E:58:4B:5D:F9:FE:9A:A7:E2:A9:2A:57:36:C2:E6:1A:C9:26:E9"
+      ]
+    }
+  }
+]

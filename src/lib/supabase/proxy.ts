@@ -9,6 +9,7 @@ function isSeoAsset(path: string): boolean {
   return (
     path === "/robots.txt" ||
     path === "/sitemap.xml" ||
+    path.startsWith("/.well-known/") ||
     path === "/opengraph-image" ||
     path.startsWith("/opengraph-image") ||
     path === "/manifest.webmanifest" ||
