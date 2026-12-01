@@ -92,9 +92,28 @@ export function MarketingFooter() {
         </nav>
         <p>Kurs ve okul ders programı yönetimi</p>
         <StoreBadges location="footer" />
-        <p className="landing-footer__copy">
-          © {new Date().getFullYear()} Derso. Tüm hakları saklıdır.
-        </p>
+        <div className="landing-footer__bottom">
+          <p className="landing-footer__copy">
+            © {new Date().getFullYear()} Derso. Tüm hakları saklıdır.
+          </p>
+          <a
+            href="https://skylinesteknoloji.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="landing-footer__powered"
+            aria-label="Powered by Skylines Teknoloji"
+          >
+            <span>Powered by</span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/skylines-teknoloji.svg"
+              alt="Skylines Teknoloji"
+              width={102}
+              height={32}
+              loading="lazy"
+            />
+          </a>
+        </div>
       </div>
     </footer>
   );

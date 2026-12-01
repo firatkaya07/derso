@@ -912,6 +912,8 @@
   background: var(--landing-ink);
   color: rgba(255, 255, 255, 0.55);
   padding: 1.75rem 1.25rem;
+  /* Sağ alttaki sabit iletişim butonu "Powered by" logosunu örtmesin */
+  padding-bottom: 5.5rem;
 }
 
 .landing-footer__inner {
@@ -954,6 +956,45 @@
   font-size: 0.75rem;
   color: rgba(255, 255, 255, 0.35);
   margin-top: 0.25rem;
+}
+
+.landing-footer__bottom {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: 0.25rem;
+}
+
+.landing-footer__bottom .landing-footer__copy {
+  width: auto;
+  margin-top: 0;
+}
+
+.landing-footer__powered {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  opacity: 0.8;
+  transition: opacity 180ms ease;
+}
+
+.landing-footer__powered:hover,
+.landing-footer__powered:focus-visible {
+  opacity: 1;
+}
+
+.landing-footer__powered img {
+  display: block;
+  height: 32px;
+  width: auto;
 }
 
 /* ── Motion ── */
